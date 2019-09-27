@@ -1,6 +1,6 @@
 CubeSpawn wiki!
 
-[System Architecture](System Architecture)
+[System Architecture](https://github.com/CubeSpawnParts/625_CubeSpawn-2019/wiki/System-Architecture)
 
 Electronics
 
